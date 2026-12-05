@@ -10,3 +10,5 @@ results/runs/
 
 # macOS
 .DS_Store
+results/logs/run_progress.txt
+data/*.csv
