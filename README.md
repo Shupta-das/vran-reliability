@@ -31,6 +31,8 @@ pip install -r requirements.txt
 
 `requirements.txt` lists numpy, pandas, scipy, scikit-learn, matplotlib and torch (the versions we used).
 
+Download `srslte_v19.03.csv` from https://github.com/agsaaved/vrain and put it in the `data/` folder.
+
 ## 2. Run (always from the `vran-reliability` folder)
 
 | Step | Command | What it does | Time (8-core laptop) |
