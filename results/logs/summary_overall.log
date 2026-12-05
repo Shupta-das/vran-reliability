@@ -1,0 +1,18 @@
+Best variant (lowest worst-station failure over T1-T5):
+             worst     cpu
+method                    
+A1-dynamic  0.0771  3.1408
+A1-static   0.0774  3.1251
+A2-dynamic  0.0625  2.8391
+A2-static   0.0628  2.8188
+-> A2-static
+
+Chi-squared tests (best variant vs vrAIn):
+  scenario  ours_rate  vrain_rate  chi2_vs_vrain  p_vs_vrain  chi2_goal_ours  p_goal_ours  chi2_goal_vrain  p_goal_vrain runs_test   p_runs  ours_runs_met  vrain_runs_met  runs  ours_better_runs  p_sign
+0       T1    0.05422     0.09171      896.97155         0.0        32.46223      0.00000     3.164916e+03           0.0    Fisher  0.48718              2               0    20                20     0.0
+1       T2    0.08902     0.15552     1779.75410         0.0      2768.91837      0.00000     2.025334e+04           0.0    Fisher  0.48718              2               0    20                20     0.0
+2       T3    0.05190     0.09341     2208.90562         0.0        13.18726      0.00028     6.856726e+03           0.0    Fisher  0.00832              7               0    20                20     0.0
+3       T4    0.06016     0.10328     1069.49356         0.0       187.83723      0.00000     5.162673e+03           0.0    Fisher  0.00123              9               0    20                20     0.0
+4       T5    0.05056     0.28940   489078.63799         0.0        15.95409      0.00006     2.919035e+06           0.0    Fisher  1.00000              0               0    20                20     0.0
+
+Guarantee check: largest excess over all runs of our controllers = 44.65 (bound 44.95) -> HOLDS

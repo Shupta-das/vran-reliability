@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Per-period log files and raw run arrays are large (re-create them with `python -m experiments.run`)
+results/logs/T*/
+results/runs/
+
+# macOS
+.DS_Store

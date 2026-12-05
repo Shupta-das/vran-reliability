@@ -1,0 +1,8 @@
+Scenario T2: mean over 20 seeds (percent columns in %, CPU in cores; goal_met = % of runs where every station <= 5%; guarantee_excess = max over runs, must be <= 44.95)
+            failed   worst  worst_hour  after_rise    cpu  goal_met     cut  net_on  guarantee_excess
+method                                                                                               
+A1-static   10.628  10.773      19.333      16.021  2.877       0.0  48.104     0.0             17.70
+A1-dynamic  10.668  10.806      19.167      15.646  2.900       0.0  48.631     0.0              8.10
+A2-static    8.902   9.069      16.444      12.771  2.607      10.0  25.417     0.0             10.30
+A2-dynamic   8.953   9.093      16.667      12.688  2.614       5.0  26.155     0.0              8.45
+vrAIn       15.552  21.745      51.083      30.042  2.755       0.0     NaN     NaN               NaN

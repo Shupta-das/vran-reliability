@@ -1,0 +1,7 @@
+# Python 3.9 or newer. Versions used for the results in the report:
+numpy==2.0.2
+pandas==2.3.3
+scipy==1.13.1
+scikit-learn==1.6.1
+matplotlib==3.9.4
+torch==2.8.0

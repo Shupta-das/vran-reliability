@@ -1,0 +1,36 @@
+seed 0 Linear regression (degree-2 terms)   ratio error 0.075  share error 13.6 pts  too low  3.3%
+seed 0 k-nearest neighbours (k = 10)        ratio error 0.048  share error  6.5 pts  too low  9.6%
+seed 0 Neural network (64-64)               ratio error 0.047  share error  6.1 pts  too low  8.6%
+seed 0 Random forest (300 trees)            ratio error 0.034  share error  2.8 pts  too low 12.4%
+seed 0 Gradient-boosted trees               ratio error 0.036  share error  4.2 pts  too low 13.9%
+seed 1 Linear regression (degree-2 terms)   ratio error 0.084  share error 14.8 pts  too low  3.3%
+seed 1 k-nearest neighbours (k = 10)        ratio error 0.056  share error  6.9 pts  too low  8.6%
+seed 1 Neural network (64-64)               ratio error 0.059  share error  8.7 pts  too low  9.6%
+seed 1 Random forest (300 trees)            ratio error 0.041  share error  2.8 pts  too low 12.0%
+seed 1 Gradient-boosted trees               ratio error 0.043  share error  4.3 pts  too low 11.0%
+seed 2 Linear regression (degree-2 terms)   ratio error 0.090  share error 15.6 pts  too low  4.8%
+seed 2 k-nearest neighbours (k = 10)        ratio error 0.060  share error  7.5 pts  too low 13.9%
+seed 2 Neural network (64-64)               ratio error 0.063  share error  9.5 pts  too low  7.7%
+seed 2 Random forest (300 trees)            ratio error 0.044  share error  3.8 pts  too low 15.8%
+seed 2 Gradient-boosted trees               ratio error 0.046  share error  5.3 pts  too low 13.4%
+seed 3 Linear regression (degree-2 terms)   ratio error 0.087  share error 15.6 pts  too low  3.8%
+seed 3 k-nearest neighbours (k = 10)        ratio error 0.057  share error  7.0 pts  too low 12.4%
+seed 3 Neural network (64-64)               ratio error 0.059  share error  7.3 pts  too low  9.6%
+seed 3 Random forest (300 trees)            ratio error 0.044  share error  3.1 pts  too low 12.4%
+seed 3 Gradient-boosted trees               ratio error 0.045  share error  4.6 pts  too low 12.0%
+seed 4 Linear regression (degree-2 terms)   ratio error 0.083  share error 15.7 pts  too low  2.9%
+seed 4 k-nearest neighbours (k = 10)        ratio error 0.054  share error  7.0 pts  too low  9.1%
+seed 4 Neural network (64-64)               ratio error 0.063  share error  7.7 pts  too low 14.4%
+seed 4 Random forest (300 trees)            ratio error 0.040  share error  3.3 pts  too low 13.9%
+seed 4 Gradient-boosted trees               ratio error 0.042  share error  5.1 pts  too low  9.1%
+
+Average over 5 seeds (sorted by share error):
+                                    ratio_err  share_err  share_sd  too_low
+model                                                                      
+Random forest (300 trees)              0.0408     0.0317    0.0043   0.1330
+Gradient-boosted trees                 0.0424     0.0472    0.0049   0.1187
+k-nearest neighbours (k = 10)          0.0548     0.0698    0.0037   0.1072
+Neural network (64-64)                 0.0582     0.0786    0.0127   0.0995
+Linear regression (degree-2 terms)     0.0839     0.1504    0.0091   0.0364
+
+Selected: Random forest (300 trees)
